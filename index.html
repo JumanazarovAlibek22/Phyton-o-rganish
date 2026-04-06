@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Python o'rganish markazi | Interaktiv darslar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <div class="container" style="padding: 0;">
+        <div class="logo-area">
+            <h1>
+                🐍 PythonLab
+                <span class="python-badge">interaktiv darslar</span>
+            </h1>
+            <div class="nav-links">
+                <button class="nav-btn active" data-tab="learn">📘 O'rganish</button>
+                <button class="nav-btn" data-tab="practice">💻 Amaliyot</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <!-- O'rganish va amaliyot tablari -->
+    <div id="learnTab">
+        <div class="dashboard">
+            <!-- Chap panel: darslar -->
+            <div class="card">
+                <div class="card-header">
+                    📖 Python darslari
+                    <span class="score-badge" id="lessonCounter">1/6</span>
+                </div>
+                <div class="card-body">
+                    <div class="lesson-list" id="lessonList">
+                        <!-- darslar js orqali yuklanadi -->
+                    </div>
+                    <div style="margin-top: 1rem; font-size: 0.85rem; color:#2c7da0;">
+                        ✅ Har bir darsdan keyin kodni sinab ko'ring!
+                    </div>
+                </div>
+            </div>
+
+            <!-- O'ng panel: interaktiv kod va tushuntirish -->
+            <div class="card">
+                <div class="card-header">
+                    🧪 Kod maydoni &nbsp;|&nbsp; <span id="currentLessonTitle">O'zgaruvchilar</span>
+                </div>
+                <div class="card-body">
+                    <div id="lessonExplanation" style="background: #eef3fc; padding: 1rem; border-radius: 20px; margin-bottom: 1rem;">
+                        Python dasturlash tili — sodda va kuchli.
+                    </div>
+                    <div class="code-editor">
+                        <div class="code-header">
+                            <span>✏️ Python kodingiz</span>
+                            <span>▶️ Run</span>
+                        </div>
+                        <textarea id="pythonCodeInput" class="code-area" rows="5" placeholder="print('Salom Python!')"></textarea>
+                        <button id="runCodeBtn" class="btn-run">🚀 Run (ijro etish)</button>
+                        <div class="output-console" id="outputConsole">
+                            > Natija shu yerda ko'rinadi
+                        </div>
+                    </div>
+
+                    <!-- Kichik viktorina -->
+                    <div class="quiz-area" id="quizContainer">
+                        <div class="flex-between">
+                            <strong>📝 Tezkor test</strong>
+                            <span id="quizScoreBadge" class="score-badge">⭐ 0 ball</span>
+                        </div>
+                        <div id="quizDynamic"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="practiceTab" style="display: none;">
+        <div class="card">
+            <div class="card-header">
+                💪 Mustaqil mashq qilish maydoni
+            </div>
+            <div class="card-body">
+                <p>Quyidagi masalalarni yeching yoki o'zingizning Python kodingizni yozing. <br>
+                <strong>Masalan:</strong> "Foydalanuvchidan son olib, uning kvadratini chiqaradigan dastur yozing"</p>
+                <div class="code-editor" style="margin-top: 15px;">
+                    <textarea id="practiceCodeArea" class="code-area" rows="7" placeholder="# O'z kodlaringizni yozing
+name = input('Ismingizni kiriting: ')
+print(f'Salom, {name}!')"></textarea>
+                    <button id="runPracticeBtn" class="btn-run">▶️ Kodni ishga tushirish</button>
+                    <div class="output-console" id="practiceOutput">Bu yerda natija chiqadi...</div>
+                </div>
+                <div style="margin-top: 20px; background:#eaf7ea; border-radius: 20px; padding: 12px;">
+                    💡 <strong>Maslahat:</strong> input() orqali foydalanuvchi bilan muloqot qilishingiz mumkin. Konsolda ishlaydi!
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    🐍 Python asoslarini interaktiv o'rganing | Har bir darsda kod yozing va test topshiring
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
